@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLE-Lock-Windows", "BLE-Lock-Windows\BLE-Lock-Windows.csproj", "{EBA632E7-453A-4E6E-890C-A76F6098E066}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBA632E7-453A-4E6E-890C-A76F6098E066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBA632E7-453A-4E6E-890C-A76F6098E066}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBA632E7-453A-4E6E-890C-A76F6098E066}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBA632E7-453A-4E6E-890C-A76F6098E066}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C21BD612-1632-4850-86D9-DD19F5EB3E96}
+	EndGlobalSection
+EndGlobal
